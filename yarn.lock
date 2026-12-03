@@ -936,6 +936,11 @@
   resolved "https://registry.yarnpkg.com/@kong/icons/-/icons-1.64.0.tgz#08534ab1221eefecc2f167ffef5e4c91f8c1e036"
   integrity sha512-OQWI1OtVFD0qA1ngDOVnCmK2EFUbtjCcyqG8S8y0rPI+9dQNVw/3kXO2yargA0deu4JdDMb3+KsP5WaoKuGFTA==
 
+"@kong/icons@^1.65.0":
+  version "1.65.0"
+  resolved "https://registry.yarnpkg.com/@kong/icons/-/icons-1.65.0.tgz#d90a0518fff63baef28337cf074f0e924568f934"
+  integrity sha512-+MCaVk85TJLW36897LBh1Pj9TfmEnX2cna9ac6GkUDK+SP9YjQSfXTK52Ek6MVbj7r0Kc6Jkiu7hNZHkU5sECw==
+
 "@kong/kongponents@^9.66.18":
   version "9.66.18"
   resolved "https://registry.yarnpkg.com/@kong/kongponents/-/kongponents-9.66.18.tgz#d4434fccb1d8dfdeb07faec9a8457a89da251bdb"
