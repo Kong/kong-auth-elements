@@ -1,3 +1,11 @@
+## [2.13.71](https://github.com/Kong/kong-auth-elements/compare/v2.13.70...v2.13.71) (2026-12-03)
+
+
+### Bug Fixes
+
+* **deps:** update all non-major dependencies with stable versions ([#2030](https://github.com/Kong/kong-auth-elements/issues/2030)) ([3bd8777](https://github.com/Kong/kong-auth-elements/commit/3bd877706b329a893087373c44fec55a5987dbbe))
+* **deps:** update dependency @kong/icons to ^1.65.0 ([#2031](https://github.com/Kong/kong-auth-elements/issues/2031)) ([1d2c8de](https://github.com/Kong/kong-auth-elements/commit/1d2c8de55ed64e7fea0b0b316f92ba159cb3844f))
+
 ## [2.13.70](https://github.com/Kong/kong-auth-elements/compare/v2.13.69...v2.13.70) (2026-10-30)
 
 
