@@ -946,10 +946,10 @@
   resolved "https://registry.yarnpkg.com/@kong/icons/-/icons-1.65.0.tgz#d90a0518fff63baef28337cf074f0e924568f934"
   integrity sha512-+MCaVk85TJLW36897LBh1Pj9TfmEnX2cna9ac6GkUDK+SP9YjQSfXTK52Ek6MVbj7r0Kc6Jkiu7hNZHkU5sECw==
 
-"@kong/kongponents@^9.66.18":
-  version "9.66.18"
-  resolved "https://registry.yarnpkg.com/@kong/kongponents/-/kongponents-9.66.18.tgz#d4434fccb1d8dfdeb07faec9a8457a89da251bdb"
-  integrity sha512-ZZKbMbIPzKLdCFUgGkusmNjVhDi4qHFOfrtIrcQpL0hkZU1eVz4FcBzj0QC6JQJhmWc/FZBZ8kCsytK/ZMMjBg==
+"@kong/kongponents@^9.66.19":
+  version "9.66.19"
+  resolved "https://registry.yarnpkg.com/@kong/kongponents/-/kongponents-9.66.19.tgz#c7144ee94e19c49f8ef424fe5d851282a34f0e8b"
+  integrity sha512-CCdMJXv2rmsEE4rwTT8Xk7KuirdVvFk2tDk5U9ZEJTKT6J8SbcSiF5GFtPM7EcR4gGosGUJdPCZ4ZbZrSsvUEw==
   dependencies:
     "@floating-ui/vue" "^1.1.11"
     "@kong/icons" "^1.64.0"
