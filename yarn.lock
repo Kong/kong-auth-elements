@@ -907,10 +907,10 @@
   resolved "https://registry.yarnpkg.com/@keyv/serialize/-/serialize-1.1.1.tgz#0c01dd3a3483882af7cf3878d4e71d505c81fc4a"
   integrity sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA==
 
-"@kong/design-tokens@^3.5.3":
-  version "3.5.3"
-  resolved "https://registry.yarnpkg.com/@kong/design-tokens/-/design-tokens-3.5.3.tgz#57e20b021ec0d34fa8e89df9bcd941dd7781f689"
-  integrity sha512-wduCYnjcv9NKMEB1LVm8N0FfwUmidTo6PGAN8p6ae9SiZoT2INgYddT4t9KY5f/7LaubSiWSmiEVxXJR+ABDBA==
+"@kong/design-tokens@^3.6.0":
+  version "3.6.0"
+  resolved "https://registry.yarnpkg.com/@kong/design-tokens/-/design-tokens-3.6.0.tgz#c4a34e3918afe0772ec05cb3d86f2c835e21b81c"
+  integrity sha512-DSdMDw+vf/qie5jjhPIhzqNU/yCKtUlMNuyPRM+ApuZb/oWZJGnZcbYvC1dpYTDbnTQZ30qQkvmXIFaO0KA0Jg==
 
 "@kong/eslint-config-kong-ui@^1.8.1":
   version "1.8.1"
@@ -967,10 +967,10 @@
     vue-clamp "^1.7.2"
     vue-draggable-next "^2.3.0"
 
-"@kong/stylelint-plugin-design-tokens@^2.0.3":
-  version "2.0.3"
-  resolved "https://registry.yarnpkg.com/@kong/stylelint-plugin-design-tokens/-/stylelint-plugin-design-tokens-2.0.3.tgz#0c29f2de908a60d993f03c78248448e1ae05b6d3"
-  integrity sha512-gQjshb59P0AEH5Y0Fa+rphgBEtXVwcxN/BNFPMv1alpCL2VQvM9w30HhNTM/m5by7P5uQdcxa9uStkYvZLXebQ==
+"@kong/stylelint-plugin-design-tokens@^2.1.0":
+  version "2.1.0"
+  resolved "https://registry.yarnpkg.com/@kong/stylelint-plugin-design-tokens/-/stylelint-plugin-design-tokens-2.1.0.tgz#071ea8cc34613fd49fbef8e40d3daf691e5209b8"
+  integrity sha512-Z6f9i0c1RmkrNd9vEkHmyQnYZRbfSt/zF/g42pMwBwqqeY7IpLY/kXEy6Dk+yyuRW1FYyL5EqmOyIHNO4fIq+A==
 
 "@npmcli/agent@^4.0.0":
   version "4.0.2"
