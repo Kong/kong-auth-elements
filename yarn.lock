@@ -7039,7 +7039,7 @@ stylelint-scss@^7.5.0:
     postcss-selector-parser "^7.1.6"
     postcss-value-parser "^4.2.0"
 
-stylelint@^18.1.0:
+stylelint@^18.2.0:
   version "18.2.0"
   resolved "https://registry.yarnpkg.com/stylelint/-/stylelint-18.2.0.tgz#080f992f243ad26a5ed2085771b3b9d6b9604cee"
   integrity sha512-QTXlfi4m+jnei3ZgWOk4NqtLdCXEGNaM8MYAu9mCx+f+WrXJXL6qZiM9mA/GU8ZFZLZry/8vxFwPJTBVcy5MfQ==
