@@ -39,15 +39,15 @@
   "dependencies": {
     "@kong/icons": "^1.65.0",
     "@xstate/vue": "^2.0.0",
-    "axios": "^1.21.1",
+    "axios": "^1.22.0",
     "vue": "^3.5.46",
     "vue-recaptcha": "^2.0.3",
     "xstate": "^4.38.3"
   },
   "devDependencies": {
     "@babel/types": "^8.1.5",
-    "@commitlint/cli": "^21.2.4",
-    "@commitlint/config-conventional": "^21.2.4",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
     "@cypress/vite-dev-server": "^8.0.0",
     "@cypress/vue": "^7.0.1",
     "@digitalroute/cz-conventional-changelog-for-jira": "^8.0.1",
@@ -59,7 +59,7 @@
     "@semantic-release/changelog": "^7.0.0",
     "@semantic-release/git": "^11.0.1",
     "@types/node": "^26.6.11",
-    "@vitejs/plugin-vue": "^6.0.11",
+    "@vitejs/plugin-vue": "^6.1.1",
     "@vue/tsconfig": "^0.9.1",
     "commitizen": "^4.3.2",
     "cross-env": "^10.1.0",
@@ -81,7 +81,7 @@
     "vite": "^8.4.1",
     "vite-plugin-vue-devtools": "^8.2.1",
     "vue-router": "^5.6.1",
-    "vue-tsc": "^3.3.14"
+    "vue-tsc": "^3.4.1"
   },
   "peerDependencies": {
     "@kong/kongponents": "^8.126.2 || ^9.0.0",
@@ -156,7 +156,7 @@
     "node": ">=22.20.0"
   },
   "volta": {
-    "node": "26.13.1",
+    "node": "26.15.0",
     "yarn": "1.22.22"
   }
 }
