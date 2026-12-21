@@ -643,10 +643,10 @@
     node-html-parser "5.3.3"
     semver "^7.7.3"
 
-"@cypress/vue@^7.0.1":
-  version "7.0.1"
-  resolved "https://registry.yarnpkg.com/@cypress/vue/-/vue-7.0.1.tgz#cb2c8e7cc3273bc0b3ee720462f45ef03c422097"
-  integrity sha512-V7nI+NneyUGQ27z4Mzgbqyv59wEnMxfktfaiXzMXRXCpttfqfx3G4MdK6nacpMfEZve8IfVK6eVrWkogPRpWxw==
+"@cypress/vue@^7.0.2":
+  version "7.0.2"
+  resolved "https://registry.yarnpkg.com/@cypress/vue/-/vue-7.0.2.tgz#072d4e0f64468370cd8b54f9e01d02410bd138b4"
+  integrity sha512-0zMF+R0Gd+ikqnPBFh5ifg+i6l34S0tiQDyXz0AysdabNpdpioW4WxBzJ4Mf9+TELsquY5kl01EqRLCyMkFOMQ==
 
 "@cypress/xvfb@^1.2.4":
   version "1.2.4"
