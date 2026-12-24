@@ -49,7 +49,7 @@
     "@commitlint/cli": "^21.2.4",
     "@commitlint/config-conventional": "^21.2.4",
     "@cypress/vite-dev-server": "^8.0.0",
-    "@cypress/vue": "^7.0.1",
+    "@cypress/vue": "^7.0.2",
     "@digitalroute/cz-conventional-changelog-for-jira": "^8.0.1",
     "@evilmartians/lefthook": "^2.2.4",
     "@kong/design-tokens": "^3.6.1",
